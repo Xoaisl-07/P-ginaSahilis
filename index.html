@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe8f0">
+  <title>Un detalle para Sahilis 🌷</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <!-- PANTALLA DE INICIO -->
+    <section id="inicio" class="pantalla activa">
+
+      <div class="corazon">♡</div>
+
+      <h1>Hola, Sahilis 💗</h1>
+
+      <p>
+        Tengo algo preparado para ti...
+        Espero que te guste.
+      </p>
+
+      <div class="regalo">🎁</div>
+
+      <button id="abrir">
+        Abrir el regalo
+      </button>
+
+      <span class="detalle">
+        Un pequeño detalle para ti
+      </span>
+
+    </section>
+
+
+    <!-- PANTALLA DE CONTRASEÑA -->
+    <section id="codigo" class="pantalla">
+
+      <div class="candado">🔐</div>
+
+      <h1>¡Un momento!</h1>
+
+      <p>
+        Este regalo tiene un pequeño secreto.
+      </p>
+
+      <p class="pista">
+        Pista: día uno en el que hablamos. 💌
+      </p>
+
+      <input
+        type="password"
+        id="clave"
+        maxlength="4"
+        inputmode="numeric"
+        placeholder="••••"
+        autocomplete="off"
+      >
+
+      <p id="error"></p>
+
+      <button id="comprobar">
+        Desbloquear regalo
+      </button>
+
+      <button id="volver" class="secundario">
+        Volver
+      </button>
+
+    </section>
+
+
+    <!-- PANTALLA DE SORPRESA -->
+    <section id="final" class="pantalla">
+
+      <div class="estrellitas">✦ ✧ ✦</div>
+
+      <h1>¡Sorpresa, Sahilis! 🌷</h1>
+
+      <p>
+        Hay pequeños detalles que pueden alegrar un día.
+      </p>
+
+      <div class="escenario">
+
+        <canvas
+          id="dibujo"
+          width="144"
+          height="108"
+        ></canvas>
+
+      </div>
+
+      <h2>Un pequeño detalle para ti. 🌸</h2>
+
+      <p class="mensaje">
+        Espero que te saque una sonrisa.
+        A veces los detalles más bonitos llegan sin esperarlos. 💗
+      </p>
+
+      <div class="firma">
+        Con una sonrisa para ti ♡
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
